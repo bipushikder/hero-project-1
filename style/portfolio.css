@@ -243,3 +243,46 @@ nav{
     text-align: center;
     padding: 69px 0 121px 0;
 }
+
+/* footer  */
+
+.footer-main {
+    background-color: #FFF8F3;
+    padding-top: 130px;
+    padding-bottom: 130px;
+    
+}
+.footer-content{
+    width: 71%;
+    max-width: 1140px;
+    display: flex;
+    gap: 50px;
+    margin: 0 auto;
+    
+}
+.footer-social{
+    max-width: 562px;
+}
+.footer-social h2{
+    font-size: 35px;
+    /* font-weight: 700; */
+    padding-bottom: 20px;
+}
+.footer-social p{
+    font-size: 16px;
+    line-height: 28px;
+    padding-bottom: 30px;
+}
+.social-img{
+    display: flex;
+    gap: 30px;
+}
+
+.footer-form h2{
+    font-size: 35px;
+    padding-bottom: 28px;
+}
+.footer-form input {
+    width: 461px;
+    height: 64px;
+}
